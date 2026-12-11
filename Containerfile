@@ -1,4 +1,4 @@
-FROM fedora:42
+FROM fedora:45
 
 # misc tools
 RUN dnf update -y && dnf install -y \
@@ -12,7 +12,8 @@ RUN dnf update -y && dnf install -y \
   python3-pip \
   zsh \
   ps \
-  wl-clipboard
+  wl-clipboard \
+  podman-remote
 
 # fasd
 RUN git clone https://github.com/clvv/fasd && \
